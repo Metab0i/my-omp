@@ -1,7 +1,7 @@
 shellPath: C:\Program Files\Git\bin\bash.exe
 modelRoles:
+  advisor: opencode-go/glm-5.4
   default: opencode-go/deepseek-v4.1-flash
-  advisor: opencode-go/kimi-k3.1-pro:high
 symbolPreset: unicode
 composer:
   shape: pi
