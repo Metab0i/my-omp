@@ -1,6 +1,6 @@
 shellPath: C:\Program Files\Git\bin\bash.exe
 modelRoles:
-  advisor: opencode-go/glm-5.4
+  advisor: opencode-go/glm-5.4:high
   default: opencode-go/deepseek-v4.1-flash
 symbolPreset: unicode
 composer:
@@ -51,4 +51,5 @@ computer:
 checkpoint:
   enabled: true
 task:
+  autoParallel: "on"
   enableLsp: false
