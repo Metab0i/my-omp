@@ -51,5 +51,5 @@ computer:
 checkpoint:
   enabled: true
 task:
-  autoParallel: "on"
+  autoParallel: "suggest"
   enableLsp: false
