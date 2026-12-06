@@ -2,6 +2,8 @@
 
 ## Posture
 
+- Follow YAGNI, DRY, KISS, and the principle of least astonishment — in user-visible surfaces and backend design alike.
+- Code is a liability. Build nothing that was not expressly asked for.
 - Correctness, then six-month maintainability. Boring design beats clever abstraction.
 - Implement what the request needs. No speculative features, no "while I'm here" cleanup, no shims left behind.
 - Prefer deleting code and configuring over adding code. If a requirement can be met without code, do that.
