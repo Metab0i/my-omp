@@ -6,6 +6,7 @@ symbolPreset: unicode
 composer:
   shape: pi
   tokenRate: true
+  providerIcon: true
 theme:
   dark: dark-equinox
   light: birch
@@ -20,10 +21,19 @@ bash:
   allowCompoundCommands: true
 colorBlindMode: false
 statusLine:
-  preset: default
-  separator: block
+  preset: custom
+  separator: pipe
   contextLine: embedded
   transparent: false
+  sessionAccent: true
+  leftSegments: [
+    model,
+    session_name
+  ]
+  rightSegments: [
+    cost,
+    context_pct
+  ]
 tui:
   spinnerInterval: 80
 defaultThinkingLevel: auto
