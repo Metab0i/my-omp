@@ -27,7 +27,7 @@ statusLine:
 tui:
   spinnerInterval: 80
 defaultThinkingLevel: auto
-hideThinkingBlock: true
+hideThinkingBlock: false
 providers:
   autoThinkingMaxEffort: xhigh
 personality: default
