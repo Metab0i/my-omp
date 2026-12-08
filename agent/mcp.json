@@ -23,6 +23,15 @@
       ],
       "enabled": false,
       "instructions": false
+    },
+    "vortex": {
+      "type": "http",
+      "url": "http://127.0.0.1:3701/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VORTEX_MCP_TOKEN}"
+      },
+      "enabled": true,
+      "instructions": false
     }
   }
 }
