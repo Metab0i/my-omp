@@ -1,6 +1,6 @@
 shellPath: C:\Program Files\Git\bin\bash.exe
 modelRoles:
-  advisor: opencode-go/glm-5.4:high
+  advisor: opencode-go/glm-5.3-flash:high
   default: opencode-go/deepseek-v4.1-flash
 symbolPreset: unicode
 composer:
@@ -17,6 +17,7 @@ advisor:
   enabled: true
   continueSeverity: concern
   reviewMode: turn
+  reviewInterval: 2
 bash:
   allowCompoundCommands: true
 colorBlindMode: false
@@ -26,14 +27,8 @@ statusLine:
   contextLine: embedded
   transparent: false
   sessionAccent: true
-  leftSegments: [
-    model,
-    session_name
-  ]
-  rightSegments: [
-    cost,
-    context_pct
-  ]
+  leftSegments: [ model, session_name ]
+  rightSegments: [ cost, context_pct ]
 tui:
   spinnerInterval: 80
 defaultThinkingLevel: auto
