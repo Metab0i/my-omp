@@ -48,3 +48,5 @@ checkpoint:
 task:
   autoParallel: "suggest"
   enableLsp: false
+skills:
+  enableAgentsUser: false
