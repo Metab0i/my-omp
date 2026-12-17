@@ -28,10 +28,14 @@ Command list: README "Live daemon". Unknown dialog → `ATTENTION`; inspect, the
 - `python -m ack package MyMod.esp --include Scripts/MyMod --assets assets` → checked plugin + BSA + zip.
 - `python -m ack test scenarios/smoke.toml` runs the declarative scenario (xEdit, CK, game, asserts).
 - After a CK navmesh save on an ESL plugin, use `ck.compact` (IDs go past 0xFFF).
+- Quests: `qstage`/`qobj`; fragments: `fragment` (QUST) and `ifragment` (last INFO of a DIAL); `LAST` addresses the
+  record the previous `new` created. Save runs insert the stage log entry and set the fragment flag; QUST fragment
+  execution is verified in game (Papyrus trace).
 - Warnings appear as `WARNING` lines (stderr) and in scenario JSON; do not poll screenshots for them.
 - Exterior: `ack ck worldspaces`, `ack ck exterior Tamriel --x 0 --y 0`.
-- Assets: `ack bsa list/extract`, `ack asset info/textures`; edit with `ack asset nif-retarget FILE --from OLD --to NEW --out NEW.nif`
-  and `ack asset dds-mips FILE --keep N --out NEW.dds` (sources are never overwritten).
+- Assets: `ack bsa list/extract`, `ack asset info/textures`; edit with `ack asset nif-retarget FILE --from OLD --to NEW --out NEW.nif`,
+  `ack asset dds FILE --out NEW.dds --format BC7_UNORM` (Texconv) and `ack asset dds-mips FILE --keep N --out NEW.dds`.
+  `set | STAT | MODL | meshes\...` works; `new | INFO | EDID | DIALOG_EDID` creates nested records.
 
 ## In game
 
@@ -47,8 +51,8 @@ with `bAlwaysActive=1`, so calls work while the client has focus.
 Camera readout works, `look` accuracy untested. Verified: xEdit read/save builds, `ack plugin new`, interior cells
 with navmesh (Recast + Finalize), lighting XCLL values, Papyrus compile/attach/runtime, in-game loop via SkyLink,
 scenario runner, packaging with BSA, BSA reading/extraction, DDS/NIF inspection, exterior cells (Tamriel 0,0).
-Untested: MO2. Vertex-level navmesh editing stays in the CK UI. Asset editing covers NIF texture slots and DDS mip
-levels; geometry/material authoring and setting a STAT model through an xEdit spec remain manual or CK work.
+Untested: MO2. Vertex-level navmesh editing stays in the CK UI. Asset editing: NIF texture slots, DDS encode
+(Texconv) and mip stripping. Quest fragments run (verified via startquest/setstage and Papyrus.0.log).
 
 ## Code
 
