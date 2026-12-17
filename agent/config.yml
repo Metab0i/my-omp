@@ -14,7 +14,7 @@ update:
   auto: true
 setupVersion: 3
 advisor:
-  enabled: true
+  enabled: false
   continueSeverity: concern
   reviewMode: turn
   reviewInterval: 2
