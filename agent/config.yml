@@ -4,10 +4,10 @@ modelRoles:
   default: opencode-zen/gemini-4-neon
   plan: opencode-zen/gemini-4-neon
   slow: opencode-zen/gemini-4-neon:medium
-  task: opencode-go/deepseek-v4.1-flash:high
-  smol: opencode-go/gpt-6-luna:low
-  tiny: opencode-go/gpt-6-luna:low
-  judge: opencode-go/gpt-6-luna-decision
+  task: opencode-zen/deepseek-v4.1-flash:high
+  smol: opencode-zen/gpt-6-luna:low
+  tiny: opencode-zen/gpt-6-luna:low
+  judge: opencode-zen/gpt-6-luna-decision
 symbolPreset: unicode
 composer:
   shape: pi
@@ -61,7 +61,7 @@ task:
   showResolvedModelBadge: true
   completionProbe: false
   agentModelOverrides:
-    scout: opencode-go/deepseek-v4.1-flash:high
+    scout: opencode-zen/deepseek-v4.1-flash:high
 skills:
   enableAgentsUser: false
 compaction:
@@ -82,10 +82,5 @@ session:
   warnCost: 20
 retry:
   fallbackChains:
-    opencode-go/deepseek-v4.1-flash:
-      - opencode-zen/deepseek-v4.1-flash
-    opencode-go/gpt-6-luna:
-      - opencode-zen/gpt-6-luna
-    opencode-go/gpt-6-luna-decision:
-      - opencode-zen/gpt-6-luna-decision
+    opencode-zen/gpt-6-luna-decision:
       - opencode-zen/gemini-decision-2
