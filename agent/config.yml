@@ -3,7 +3,7 @@ modelRoles:
   advisor: opencode-go/glm-5.3-flash:high
   default: opencode-zen/gemini-4-neon
   plan: opencode-zen/gemini-4-neon
-  slow: opencode-zen/gemini-4-neon:medium
+  slow: opencode-zen/gpt-6.2-sol:medium
   task: opencode-zen/gemini-4-neon
   smol: opencode-zen/gpt-6-luna:low
   tiny: opencode-zen/gpt-6-luna:low
