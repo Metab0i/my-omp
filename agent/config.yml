@@ -87,3 +87,5 @@ retry:
       - opencode-zen/gemini-decision-2
 display:
   cacheMissMarker: true
+toolInterceptor:
+  enabled: true
