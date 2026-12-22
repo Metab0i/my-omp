@@ -68,6 +68,8 @@ skills:
 compaction:
   thresholdTokens: 150000
   idleThresholdTokens: 120000
+  spotlightTargetTokens: 50000
+  v2RetainedMessageBudget: 50000
 gc:
   autoCompress: true
   compress: true
