@@ -66,8 +66,8 @@ task:
 skills:
   enableAgentsUser: false
 compaction:
-  thresholdTokens: 100000
-  idleThresholdTokens: 80000
+  thresholdTokens: 150000
+  idleThresholdTokens: 120000
 gc:
   autoCompress: true
   compress: true
