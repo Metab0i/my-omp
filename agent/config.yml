@@ -50,7 +50,7 @@ tools:
 edit:
   mode: hashline
 computer:
-  enabled: true
+  enabled: false
 checkpoint:
   enabled: true
 task:
@@ -62,6 +62,7 @@ task:
   completionProbe: false
   agentModelOverrides:
     scout: opencode-zen/deepseek-v4.1-flash:high
+  promptCacheFanout: true
 skills:
   enableAgentsUser: false
 compaction:
@@ -84,3 +85,5 @@ retry:
   fallbackChains:
     opencode-zen/gpt-6-luna-decision:
       - opencode-zen/gemini-decision-2
+display:
+  cacheMissMarker: true
