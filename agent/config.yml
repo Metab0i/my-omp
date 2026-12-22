@@ -4,7 +4,7 @@ modelRoles:
   default: opencode-zen/gemini-4-neon
   plan: opencode-zen/gemini-4-neon
   slow: opencode-zen/gemini-4-neon:medium
-  task: opencode-zen/deepseek-v4.1-flash:high
+  task: opencode-zen/gemini-4-neon
   smol: opencode-zen/gpt-6-luna:low
   tiny: opencode-zen/gpt-6-luna:low
   judge: opencode-zen/gpt-6-luna-decision
@@ -56,7 +56,7 @@ checkpoint:
 task:
   autoParallel: "suggest"
   enableLsp: false
-  eager: preferred
+  eager: default
   maxEffort: high
   showResolvedModelBadge: true
   completionProbe: false
