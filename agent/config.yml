@@ -1,9 +1,9 @@
 shellPath: C:\Program Files\Git\bin\bash.exe
 modelRoles:
   advisor: opencode-go/glm-5.3-flash:high
-  default: opencode-zen/gemini-4-neon
+  default: opencode-zen/gpt-6.2-sol
   plan: opencode-zen/gemini-4-neon
-  slow: opencode-zen/gpt-6.2-sol:medium
+  slow: opencode-zen/gemini-4-neon:medium
   task: opencode-zen/gemini-4-neon
   smol: opencode-zen/gpt-6-luna:low
   tiny: opencode-zen/gpt-6-luna:low
